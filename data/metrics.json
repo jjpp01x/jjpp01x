@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-16",
+  "generated": "2026-11-23",
   "method": "tests as collected by `pytest --collect-only`",
   "repos": {
     "signal-radar": {
